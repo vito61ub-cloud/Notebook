@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createNote, touchNote } from '../src/model/noteModel.js';
 import { createMemoryStorage } from '../src/storage/memoryStorage.js';
-import { createNoteRepository } from '../src/storage/asyncStorageNoteRepository.js';
+import { createNoteRepository } from '../src/storage/noteRepository.js';
 
 test('create/list/update/remove note flow', async () => {
   const repository = createNoteRepository(createMemoryStorage());

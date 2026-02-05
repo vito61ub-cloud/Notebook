@@ -23,19 +23,32 @@ Each note stores:
 
 - `App.js`: list + editor UI and interactions.
 - `src/model/noteModel.js`: note creation/update/sort logic.
-- `src/storage/asyncStorageNoteRepository.js`: persistence repository abstraction.
+- `src/storage/noteRepository.js`: storage-agnostic CRUD repository logic.
+- `src/storage/asyncStorageNoteRepository.js`: AsyncStorage adapter for the app runtime.
 - `src/storage/memoryStorage.js`: in-memory adapter for testing.
+
+## How to see the app
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Start the Expo dev server:
+
+   ```bash
+   npm run start
+   ```
+
+3. Open it in one of these ways:
+   - Press `a` in the terminal for Android emulator.
+   - Press `i` for iOS simulator (macOS).
+   - Scan the QR code in Expo Go on your phone.
+   - Press `w` to open the web preview.
 
 ## Run tests
 
 ```bash
 npm test
 ```
-
-## Run app
-
-This repository includes app source, but no Expo CLI scaffolding. You can integrate these files into an Expo project and add:
-
-- `react-native`
-- `react`
-- `@react-native-async-storage/async-storage`

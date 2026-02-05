@@ -1,9 +1,11 @@
-import crypto from 'node:crypto';
+function createId() {
+  return `note_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+}
 
 export function createNote({ title = '', content = '' }) {
   const timestamp = new Date().toISOString();
   return {
-    id: crypto.randomUUID(),
+    id: createId(),
     title,
     content,
     createdAt: timestamp,
