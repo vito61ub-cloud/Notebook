@@ -1,0 +1,10 @@
+{
+  "name": "notebook-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "App.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module"
+}
